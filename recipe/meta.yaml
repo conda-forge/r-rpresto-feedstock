@@ -3,7 +3,7 @@
 
 package:
   name: r-rpresto
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 49e97b9662219b39625552459c3d2859d2feab0542f3e3e6e9f05b255d24713a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
